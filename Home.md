@@ -7,3 +7,4 @@
 * **Java** (Of course!), [Java Home](https://java.com/en/)
 
 ## **Screenshots / Gameplay**
+![Gameplay GIF](https://github.com/NaphidMc/Match3-Game/blob/master/screenshots/match3gameplay.gif)
